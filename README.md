@@ -1,23 +1,23 @@
 # Pong Game
 
-A classic Pong game implementation in C++ using SDL2.
+A classic Pong game implementation in C++ using SFML.
 
 ## Prerequisites
 
-Before building and running the game, you need to install SDL2:
+Before building and running the game, you need to install SFML:
 
 ### macOS (Homebrew)
 ```bash
-brew install sdl2
+brew install sfml
 ```
 
 ### Linux (Ubuntu/Debian)
 ```bash
-sudo apt-get install libsdl2-dev
+sudo apt-get install libsfml-dev
 ```
 
 ### Windows
-Download SDL2 development libraries from [libsdl.org](https://www.libsdl.org/download-2.0.php)
+Download SFML development libraries from [sfml-dev.org](https://www.sfml-dev.org/download.php)
 
 ## Building
 
@@ -55,17 +55,21 @@ make clean
 
 ## Project Structure
 
-- `main.cpp` - Main game loop and core game class
+- `src/main.cpp` - Main game loop and entry point
+- `src/Game.cpp` - Core game class implementation
+- `src/Paddle.cpp` - Paddle logic
+- `src/Ball.cpp` - Ball physics
+- `include/` - Header files
+- `res/` - Resources (fonts, sounds)
 - `Makefile` - Build configuration
-- `README.md` - This file
 
 ## Development Notes
 
 The boilerplate includes:
-- SDL2 window and renderer setup
-- Game loop with fixed frame rate (60 FPS)
+- SFML window and renderer setup
+- Game loop with proper frame timing
 - Event handling structure
-- Basic update/render pattern
+- Basic project structure with separate source/header files
 
 Start implementing your Pong game by adding:
 1. Paddle class/struct
@@ -73,4 +77,3 @@ Start implementing your Pong game by adding:
 3. Collision detection
 4. Score tracking
 5. Game states (menu, playing, game over)
-
